@@ -170,3 +170,13 @@ The description is **appended** to the fee label with an em dash separator (e.g.
 ---
 
 ## 📁 File Structure
+wc-gateway-adjustment/
+├── wc-gateway-adjustment.php # Main plugin file
+├── readme.txt # WordPress.org readme
+└── README.md # This file
+
+---
+
+## 👤 Author
+
+**MiladBazrafshan**
